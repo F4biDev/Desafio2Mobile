@@ -38,16 +38,15 @@
         app:boxCornerRadiusBottomStart="40dp"
         app:boxCornerRadiusTopEnd="40dp"
         app:boxCornerRadiusTopStart="40dp"
-        android:background="#2A835F"
+
+        android:layout_marginLeft="40dp"
+        android:layout_marginRight="40dp"
         >
-
-
         <com.google.android.material.textfield.TextInputEditText
             android:layout_width="match_parent"
             android:layout_height="55dp"
             android:layout_marginTop="400dp"
             android:gravity="center_vertical"
-
             android:hint="Username"
             android:paddingStart="16dp"
             android:paddingEnd="16dp"
@@ -58,17 +57,19 @@
     <com.google.android.material.textfield.TextInputLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="460dp"
+        android:layout_marginTop="490dp"
         app:boxCornerRadiusBottomEnd="30dp"
         app:boxCornerRadiusBottomStart="30dp"
         app:boxCornerRadiusTopEnd="30dp"
-        app:boxCornerRadiusTopStart="30dp">
+        app:boxCornerRadiusTopStart="30dp"
+        android:layout_marginLeft="40dp"
+        android:layout_marginRight="40dp">
 
 
         <com.google.android.material.textfield.TextInputEditText
             android:layout_width="match_parent"
             android:layout_height="55dp"
-            android:layout_marginTop="470dp"
+
             android:gravity="center_vertical"
             android:hint="Password"
             android:paddingStart="16dp"
@@ -82,7 +83,7 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal"
         android:layout_marginLeft="130dp"
-        android:layout_marginTop="530dp"
+        android:layout_marginTop="560dp"
         android:text="Forgot Password?"
         android:textAllCaps="true"
         android:textColor="#fff"
