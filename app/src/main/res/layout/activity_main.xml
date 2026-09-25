@@ -14,7 +14,7 @@
         android:id="@+id/cardIdent"
         android:layout_width="match_parent"
         android:layout_height="250dp"
-        android:backgroundTint="#332152"
+        android:backgroundTint="#DB9558"
         android:clickable="true"
         android:focusable="true"
         app:cardCornerRadius="30dp">
@@ -28,7 +28,7 @@
             <ImageView
                 android:layout_width="170dp"
                 android:layout_height="170dp"
-                android:src="@drawable/img" />
+                android:src="@drawable/casca" />
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -39,8 +39,8 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Brandy Nitti"
-                    android:textColor="#030164"
+                    android:text="Casca"
+                    android:textColor="#6E3511"
                     android:textSize="35dp"
                     android:textStyle="bold" />
 
@@ -73,5 +73,7 @@
 
 
     </androidx.cardview.widget.CardView>
+    <include layout="@layout/modelo_livro"/>
+    <include layout="@layout/modelo_livro"/>
 
 </LinearLayout>
