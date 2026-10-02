@@ -7,8 +7,8 @@
 
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/cardLogin"
-        android:layout_width="250dp"
-        android:layout_height="400dp"
+        android:layout_width="350dp"
+        android:layout_height="500dp"
         android:layout_gravity="center"
         android:clickable="true"
         android:focusable="true"
@@ -32,13 +32,17 @@
                 <com.google.android.material.textfield.TextInputEditText
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
                     android:inputType="textEmailAddress"
+                    android:layout_marginBottom="20dp"
                     android:maxLength="50" />
             </com.google.android.material.textfield.TextInputLayout>
 
             <com.google.android.material.textfield.TextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:layout_marginBottom="70dp"
                 android:hint="Digite sua senha"
                 app:endIconMode="password_toggle">
 
@@ -53,16 +57,23 @@
             <com.google.android.material.button.MaterialButton
                 style="@style/Widget.MaterialComponents.Button"
                 android:layout_width="match_parent"
+                app:cornerRadius="30dp"
+                android:layout_margin="10dp"
+                android:layout_marginTop="50dp"
                 android:layout_height="wrap_content"
-                android:backgroundTint="#FF9800"
+                android:backgroundTint="#121212"
                 android:text="Acessar" />
 
             <com.google.android.material.button.MaterialButton
                 style="@style/Widget.MaterialComponents.Button"
                 android:layout_width="match_parent"
+                app:cornerRadius="30dp"
+                android:layout_margin="10dp"
+                android:layout_marginTop="30dp"
                 android:layout_height="wrap_content"
-                android:backgroundTint="#FF9800"
+                android:backgroundTint="#FFF1D1"
                 android:text="Limpar"
+                android:textColor="@color/black"
 
                 />
 
