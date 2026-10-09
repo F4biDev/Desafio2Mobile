@@ -51,7 +51,8 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Personagem (Deuteragonista) do Anime Berserk"
-                    android:textColor="#fff"/>
+                    android:textColor="#fff"
+                    />
 
 
 
