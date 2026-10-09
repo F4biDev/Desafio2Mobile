@@ -92,7 +92,7 @@
         android:layout_height="190dp"
         android:layout_below="@id/comp1"
         android:layout_marginLeft="40dp"
-        android:layout_marginTop="63dp"
+        android:layout_marginTop="10dp"
         app:cardBackgroundColor="#FFAA2B">
 
         <LinearLayout
